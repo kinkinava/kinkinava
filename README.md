@@ -52,7 +52,8 @@ Products currently (mainly) working on
 and more...
 
 <h2>🌱 I’ve obtained the following certificates :</h2>
-
+<a href="https://www.credly.com/badges/29e8316d-ef95-4fb3-b6b9-b2d08ec94941/public_url"><img src="https://images.credly.com/size/680x680/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="drawing" width="100"/></a>
+<a href="https://www.credly.com/badges/678f9f05-e402-4193-b54f-5b2e901ac08d/public_url"><img src="https://images.credly.com/size/160x160/images/9de9a2f7-3259-4720-bb74-095563bb1e49/blob" alt="drawing" width="100"/></a>
 <a href="https://www.credly.com/badges/e00f5bbd-9e0a-4b9c-bc79-a3e178070cce/public_url"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" alt="drawing" width="100"/></a>
 <a href="https://www.credly.com/badges/d865981e-fd91-4b7d-829d-921a5ccb4aae"><img src="https://images.credly.com/size/680x680/images/53acdae5-d69f-4dda-b650-d02ed7a50dd7/image.png" alt="drawing" width="100"/></a>
 <a href="https://www.credly.com/badges/2da6ff3f-d6c2-4405-9665-045eabe552b4"><img src="https://images.credly.com/size/680x680/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" alt="drawing" width="100"/></a>
