@@ -62,6 +62,7 @@ and more...
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/WingKinWong-7842/F18F37C03909B8C1?sharingId=330696D415AD85E8"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg" alt="drawing" width="100"/></a>
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/WingKinWong-7842/AD742E1A8780D13B?sharingId=330696D415AD85E8"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="drawing" width="100"/></a>
 <a href="https://www.credly.com/badges/9345ac93-0d0d-42a8-905b-3cbe4f8054f0/public_url"><img src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" alt="drawing" width="100"/></a>
+<a href="https://www.credly.com/badges/565997aa-de85-40ab-b8e8-a9d182d7817c"><img src="https://images.credly.com/size/680x680/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" alt="KCSA: Kubernetes and Cloud Native Security Associate" width="100"/></a>
 
 <!--
 - AWS Certified Solutions Architect - Professional (AWS-SAP)
