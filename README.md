@@ -64,6 +64,7 @@ and more...
 <a href="https://www.credly.com/badges/9345ac93-0d0d-42a8-905b-3cbe4f8054f0/public_url"><img src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" alt="drawing" width="100"/></a>
 <a href="https://www.credly.com/badges/565997aa-de85-40ab-b8e8-a9d182d7817c"><img src="https://images.credly.com/size/680x680/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" alt="KCSA: Kubernetes and Cloud Native Security Associate" width="100"/></a>
 <a href="https://www.credly.com/badges/9727d4d7-7a0c-4956-b7e3-a3ed1c50e981"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" alt="CKA: Certified Kubernetes Administrator" width="100"/></a>
+<a href="https://www.credly.com/badges/e525ec2e-72ca-4770-bff9-15aadd9def1c"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" alt="CKAD: Certified Kubernetes Application Developer" width="100"/></a>
 <a href="https://www.credly.com/badges/9da50a1c-6b50-4992-be7f-af07906184e3"><img src="https://training.linuxfoundation.org/wp-content/uploads/2021/09/KCNA-Logo-300x300.png" alt="KCNA: Kubernetes and Cloud Native Associate" width="100"/></a>
 <a href="https://www.credly.com/badges/4e9dd52c-e99f-4994-96c9-e9df346bd521"><img src="https://images.credly.com/images/a50f0521-4f1f-4f9f-bcb3-2f8ea33c61a2/blob" alt="LFCA: Linux Foundation Certified IT Associate" width="100"/></a>
 
